@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<locators>
+
+    <locator name="trendyolLogo" type="xpath">//*[@id="logo"]</locator>
+    <locator name="closeGenderPopUp" type="xpath">//*[@id="gender-popup-modal"]//div[@title="Kapat"]</locator>
+    <locator name="cookiesBar" type="xpath">//*[@id="onetrust-banner-sdk"]</locator>
+    <locator name="acceptCookies" type="xpath">//*[@id="onetrust-accept-btn-handler"]</locator>
+    <locator name="searchBar" type="xpath">//div[@id='sfx-discovery-search-suggestions']//input</locator>
+    <locator name="searchIcon" type="xpath">//i[@data-testid='search-icon']</locator>
+    <locator name="notFound404Header" type="xpath">//*[@id='tydortyuzdortpage']//a/h1</locator>
+    <locator name="productsAfterSearch" type="css">.p-card-wrppr</locator>
+    <locator name="resultText" type="xpath">//div[@class='srch-rslt-title']//h1</locator>
+    <locator name="sizeFilter" type="xpath">//input[@placeholder='Beden ara']</locator>
+    <locator name="sizeResultItem" type="xpath">//input[@placeholder='Beden ara']/following::div[@class='fltrs']</locator>
+    <locator name="expandPriceFilter" type="xpath"> //div[@class='fltr-cntnr-ttl' and text()='Fiyat']</locator>
+    <locator name="minPriceFilter" type="xpath">//input[@placeholder='En Az']</locator>
+    <locator name="maxPriceFilter" type="xpath">//input[@placeholder='En Çok']</locator>
+    <locator name="priceRanceApplyFilter" type="xpath">//input[@placeholder='En Çok']/following::button[@class='fltr-srch-prc-rng-srch']</locator>
+
+</locators>

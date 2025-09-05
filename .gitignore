@@ -1,0 +1,46 @@
+# Maven build output
+/target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# Logs
+logs/
+*.log
+
+# IntelliJ IDEA / JetBrains IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# VS Code
+.vscode/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Allure results and reports
+allure-results/
+allure-report/
+
+# Test output
+test-output/
+
+# Screenshots (eğer otomatik alıyorsan)
+screenshots/
+
+# Local environment configs
+.env
+*.local
+
+# ChromeDriver / WebDriver binaries (eğer local kopyalanmışsa)
+/chromedriver.exe
+/geckodriver.exe
+
+# Java class files
+*.class
+
+# Temporary files
+*.tmp
+*.swp
